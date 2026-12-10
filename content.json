@@ -1,0 +1,28 @@
+{
+  "title": "ZAIQA | Chaat, tangy and made fresh",
+  "wa": "923417217769",
+  "para": "Street-style chaat with a proper tadka first. Mustard seeds in hot oil, then masala, then fresh veggies on top. Chatpata, the real way.",
+  "spec": "Black chana + aloo + fresh veggies, tadka first",
+  "closedBanner": "Orders for today are closed. You can still order now for the next available day.",
+  "closedNotice": "Orders for today are closed (we take orders till 2 PM). You can still send yours and we will confirm pickup for the next available day on WhatsApp.",
+  "slides": [
+    {"id":"solo","name":["Solo","Chaska"],"label":"Solo Chaska","serves":"Serves 1","price":180,"bg":"#124D27","ink":"#E7D6BC","accent":"#95CFE3","glow":"#E7D6BC","aria":"Solo Chaska bowl","photo":"images/single_katori.jpg","desc":"A crisp, single-serving bowl of black chickpeas, tender potatoes, and fresh garden veggies tossed in tangy spices."},
+    {"id":"dost","name":["Dost","Dish"],"label":"Dost Dish","serves":"Serves 4","price":650,"bg":"#550F19","ink":"#E7D6BC","accent":"#95CFE3","glow":"#E7D6BC","aria":"Dost Dish bowl","photo":"images/social_bowl.jpg","desc":"A shareable vibrant blend of spiced black chickpeas and potatoes, topped with fresh veggies, perfect for a casual group of friends."},
+    {"id":"dawat","name":["Dawat","Bowl"],"label":"Dawat Bowl","serves":"Serves 6","price":900,"bg":"#95CFE3","ink":"#124D27","accent":"#550F19","glow":"#FFFFFF","aria":"Dawat Bowl","photo":"images/family_bowl.jpg","desc":"Our signature gourmet black chickpea chaat scaled into a magnificent, high-end catering bowl built for a family gathering."}
+  ],
+  "nav": [["Menu","#menu"],["How to order","#how"],["Pickup","#info"],["Events","#events"],["Reviews","#reviews"]],
+  "strip": ["Pickup only","Orders till 2 PM","Pickup 4 PM to 6 PM","Limited batch daily"],
+  "marquee": ["Chaat","Tangy","Spicy","Imli","Juicy","Fresh","Zaiqa"],
+  "menuNote": "Limited batch daily! Tap + on your items, then tap order and confirm your order via WhatsApp!",
+  "how": ["Pick your items from the menu","Fill in your details and tap Order now","We confirm on WhatsApp"],
+  "info": [
+    {"h":"Pickup only","t":"We are currently offering pickup only, between 4 PM and 6 PM. Orders are taken till 2 PM, and pickup details are shared on WhatsApp."},
+    {"h":"Limited batch","t":"We make a limited batch fresh every day. Once it is sold out, orders close for the day, so order early."},
+    {"h":"Advance payment","t":"All orders will be processed after confirming Advance Payment only. Pay by following method, then send the screenshot on WhatsApp:","pill":"EasyPaisa 0341-7217769 (AIMAN)"}
+  ],
+  "payment": "All orders will be processed after confirming Advance Payment only. Pay using the method below and send the screenshot on WhatsApp.",
+  "events": {"h":"Bring the chaat to your party","t":"Hosting an intimate wedding, corporate mixer, or birthday party in Lahore? Our chaat brings authentic street-style flavors to your table. Share your guest count, date, time and location and let us handle the rest.","btn":"Get in touch","msg":"Hey! I would like to discuss ordering for an event.\n\nDate:\nNumber of guests:\nLocation:\nEvent time:","photos":["images/event1.jpg","images/event2.jpg","images/event3.jpg"]},
+  "reviews": {"h":"What people are saying about us","empty":"Tried ZAIQA? Send us your review on WhatsApp and see it right here.","list":[]},
+  "channel": {"h":"Join our WhatsApp Channel","t":"New batches, offers and updates, straight to your phone.","btn":"Follow the channel","url":"https://whatsapp.com/channel/0029Vb9L39iJpe8kwmBiaY1l"},
+  "footer": {"tag":"Made with love","hours":["Orders till 2 PM","Pickup: 4 PM to 6 PM"],"ig":"https://www.instagram.com/zaaiqaa_/","place":"Park View City"}
+}
